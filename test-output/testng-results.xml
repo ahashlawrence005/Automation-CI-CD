@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-04T01:45:44 IST" name="Suite" finished-at="2025-11-04T01:48:48 IST" duration-ms="183279">
+    <groups>
+      <group name="ErrorHandling">
+        <method signature="ErrorValidationsTest.LoginErrorValidations()[pri:0, instance:rahulshettyacademy.tests.ErrorValidationsTest@4dd6fd0a]" name="LoginErrorValidations" class="rahulshettyacademy.tests.ErrorValidationsTest"/>
+      </group> <!-- ErrorHandling -->
+      <group name="Purchase">
+        <method signature="SubmitOrderTest.SubmitOrder(java.util.HashMap)[pri:0, instance:rahulshettyacademy.tests.SubmitOrderTest@4e0ae11f]" name="SubmitOrder" class="rahulshettyacademy.tests.SubmitOrderTest"/>
+      </group> <!-- Purchase -->
+    </groups>
+    <test started-at="2025-11-04T01:45:44 IST" name="Error Validations Test" finished-at="2025-11-04T01:48:39 IST" duration-ms="174207">
+      <class name="rahulshettyacademy.tests.ErrorValidationsTest">
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:rahulshettyacademy.tests.ErrorValidationsTest@4dd6fd0a]" started-at="2025-11-04T01:45:45 IST" name="launchApplication" finished-at="2025-11-04T01:48:24 IST" duration-ms="158980" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="LoginErrorValidations()[pri:0, instance:rahulshettyacademy.tests.ErrorValidationsTest@4dd6fd0a]" started-at="2025-11-04T01:48:24 IST" name="LoginErrorValidations" finished-at="2025-11-04T01:48:24 IST" duration-ms="971" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginErrorValidations -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:rahulshettyacademy.tests.ErrorValidationsTest@4dd6fd0a]" started-at="2025-11-04T01:48:24 IST" name="tearDown" finished-at="2025-11-04T01:48:25 IST" duration-ms="286" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:rahulshettyacademy.tests.ErrorValidationsTest@4dd6fd0a]" started-at="2025-11-04T01:48:25 IST" name="launchApplication" finished-at="2025-11-04T01:48:29 IST" duration-ms="4277" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="ProductErrorValidations()[pri:0, instance:rahulshettyacademy.tests.ErrorValidationsTest@4dd6fd0a]" started-at="2025-11-04T01:48:29 IST" name="ProductErrorValidations" finished-at="2025-11-04T01:48:38 IST" duration-ms="9395" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ProductErrorValidations -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:rahulshettyacademy.tests.ErrorValidationsTest@4dd6fd0a]" started-at="2025-11-04T01:48:38 IST" name="tearDown" finished-at="2025-11-04T01:48:39 IST" duration-ms="178" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- rahulshettyacademy.tests.ErrorValidationsTest -->
+    </test> <!-- Error Validations Test -->
+    <test started-at="2025-11-04T01:45:44 IST" name="Submit Order Test" finished-at="2025-11-04T01:48:48 IST" duration-ms="183279">
+      <class name="rahulshettyacademy.tests.SubmitOrderTest">
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:rahulshettyacademy.tests.SubmitOrderTest@4e0ae11f]" started-at="2025-11-04T01:45:45 IST" name="launchApplication" finished-at="2025-11-04T01:48:24 IST" duration-ms="158684" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="SubmitOrder(java.util.HashMap)[pri:0, instance:rahulshettyacademy.tests.SubmitOrderTest@4e0ae11f]" started-at="2025-11-04T01:48:24 IST" name="SubmitOrder" data-provider="getData" finished-at="2025-11-04T01:48:34 IST" duration-ms="10580" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{password=Ireneahash56*, product=ZARA COAT 3, email=jerome@gmail.com}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SubmitOrder -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:rahulshettyacademy.tests.SubmitOrderTest@4e0ae11f]" started-at="2025-11-04T01:48:34 IST" name="tearDown" finished-at="2025-11-04T01:48:34 IST" duration-ms="177" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:rahulshettyacademy.tests.SubmitOrderTest@4e0ae11f]" started-at="2025-11-04T01:48:34 IST" name="launchApplication" finished-at="2025-11-04T01:48:38 IST" duration-ms="3671" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="SubmitOrder(java.util.HashMap)[pri:0, instance:rahulshettyacademy.tests.SubmitOrderTest@4e0ae11f]" started-at="2025-11-04T01:48:38 IST" name="SubmitOrder" data-provider="getData" finished-at="2025-11-04T01:48:42 IST" duration-ms="4378" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{password=Ireneahash56*, product=ADIDAS ORIGINAL, email=benny@gmail.com}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SubmitOrder -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:rahulshettyacademy.tests.SubmitOrderTest@4e0ae11f]" started-at="2025-11-04T01:48:42 IST" name="tearDown" finished-at="2025-11-04T01:48:43 IST" duration-ms="173" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:rahulshettyacademy.tests.SubmitOrderTest@4e0ae11f]" started-at="2025-11-04T01:48:43 IST" name="launchApplication" finished-at="2025-11-04T01:48:46 IST" duration-ms="3651" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="OrderHistoryTest()[pri:0, instance:rahulshettyacademy.tests.SubmitOrderTest@4e0ae11f]" started-at="2025-11-04T01:48:46 IST" name="OrderHistoryTest" finished-at="2025-11-04T01:48:48 IST" depends-on-methods="rahulshettyacademy.tests.SubmitOrderTest.SubmitOrder" duration-ms="1405" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- OrderHistoryTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:rahulshettyacademy.tests.SubmitOrderTest@4e0ae11f]" started-at="2025-11-04T01:48:48 IST" name="tearDown" finished-at="2025-11-04T01:48:48 IST" duration-ms="152" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- rahulshettyacademy.tests.SubmitOrderTest -->
+    </test> <!-- Submit Order Test -->
+  </suite> <!-- Suite -->
+</testng-results>
